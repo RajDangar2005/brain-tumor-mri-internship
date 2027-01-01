@@ -1,0 +1,22 @@
+{
+  "random_seed": 42,
+  "image_size": [
+    224,
+    224
+  ],
+  "normalization": "training-set z-score, clip [-3, 3], map to [0, 1]",
+  "training_mean": 513.6844137015211,
+  "training_std": 659.3613043472003,
+  "patient_counts": {
+    "train": 135,
+    "validation": 29,
+    "test": 30
+  },
+  "scan_counts": {
+    "train": 1627,
+    "validation": 343,
+    "test": 328
+  },
+  "augmentation": "train only; paired flips and 90-degree rotations; image intensity scaling",
+  "patient_disjoint_check": "PASSED"
+}

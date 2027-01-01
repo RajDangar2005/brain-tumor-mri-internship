@@ -1,0 +1,12 @@
+# dataset and generated files are too large for GitHub
+*.mat
+*.zip
+*.npz
+*.npy
+processed/
+figshare_data/
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env

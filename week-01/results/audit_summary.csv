@@ -1,0 +1,4 @@
+tumor_type,total_slices,usable_slices,patients,excluded,usable_%
+glioma,1275,1275,74,0,100.0
+meningioma,708,708,82,0,100.0
+pituitary,315,315,38,0,100.0
